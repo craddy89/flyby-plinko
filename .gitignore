@@ -1,0 +1,11 @@
+node_modules/
+target/
+.tools/
+data/
+*.local
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.key
+*.secret
